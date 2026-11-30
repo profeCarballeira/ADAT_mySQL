@@ -31,5 +31,52 @@ namespace _05_CRUD_MVC_base.Controllers
              }
             return empleados;
         }
+
+        public bool Delete(int id) {
+            using (MySqlConnection conn = new MySqlConnection(cadConexion)) { 
+                conn.Open ();
+                string delete = "DELETE FROM employees WHERE EmployeeID=@ID";
+                using (MySqlCommand cmd = new MySqlCommand(delete, conn)) {
+                    cmd.Parameters.AddWithValue("@ID", id);
+                    return cmd.ExecuteNonQuery() >0;
+                }            
+            }
+        
+        }
+
+        public bool Insertar(Employee emp){
+
+            using (MySqlConnection conn = new MySqlConnection(cadConexion)) {
+                conn.Open();
+                string insert = @"INSERT INTO employees (FirstName, LastName, BirthDate)
+                                  VALUES (@FirstName, @LastName, @BirthDate)";
+                using (MySqlCommand cmd = new MySqlCommand(insert, conn)) {
+                    cmd.Parameters.AddWithValue("@FirstName", emp.FirstName);
+                    cmd.Parameters.AddWithValue("@LastName", emp.LastName);
+                    cmd.Parameters.AddWithValue("@BirthDate", emp.BirthDate);
+
+                    return cmd.ExecuteNonQuery() >0;
+                }           
+            }          
+        }
+
+        public bool Update(Employee emp) {
+            using (MySqlConnection conn = new MySqlConnection(cadConexion)) {
+                conn.Open();
+                string update = @"UPDATE employees
+                                   SET FirstName = @FirstName,
+                                       LastName = @LastName,
+                                       BirthDate = @BirthDate
+                                   WHERE EmployeeID = @EmployeeID";
+                using (MySqlCommand cmd = new MySqlCommand(update, conn)) {
+                    cmd.Parameters.AddWithValue("@FirstName", emp.FirstName);
+                    cmd.Parameters.AddWithValue("@LastName", emp.LastName);
+                    cmd.Parameters.AddWithValue("@BirthDate", emp.BirthDate);
+                    cmd.Parameters.AddWithValue("@EmployeeID", emp.EmployeeID);
+
+                    return cmd.ExecuteNonQuery() > 0;                }
+            }
+        
+        }
     }
 }

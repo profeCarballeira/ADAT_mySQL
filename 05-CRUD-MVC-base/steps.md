@@ -10,3 +10,11 @@
 1. Incluir en el form los using (Modelo y controlador)
 1. En el view (form) insertar como propiedad una instancia del EmployeeController
 1. En el view (form) crear el método CargarDatos y asociar el handler del click de Cargar con ese método
+1. En la vista crear el manejador del clic en el dgv par que cargue los datos en los campos
+1. Creamos en el controlador el método Delete (int) "borrar usand la PK"
+1. En loa vista asociar el botón "borrar" al manejador y usar "Delete" del controlador
+1. En el método CargarDatos() hacer que se muestre en el formulario (textbox...) el primer registro
+1. Creo el método insert en el controlador pasándole un Employee
+1. En la vista asigno el botón insertar al manejador que lo invoca
+1. Lo mismo con modificar en el controlador y la vista
+1. 

@@ -126,6 +126,7 @@
             btnInsertar.TabIndex = 9;
             btnInsertar.Text = "Insertar";
             btnInsertar.UseVisualStyleBackColor = true;
+            btnInsertar.Click += btnInsertar_Click;
             // 
             // btnModificar
             // 
@@ -135,6 +136,7 @@
             btnModificar.TabIndex = 10;
             btnModificar.Text = "Modificar";
             btnModificar.UseVisualStyleBackColor = true;
+            btnModificar.Click += btnModificar_Click;
             // 
             // btnBorrar
             // 
@@ -144,6 +146,7 @@
             btnBorrar.TabIndex = 11;
             btnBorrar.Text = "Borrar";
             btnBorrar.UseVisualStyleBackColor = true;
+            btnBorrar.Click += btnBorrar_Click;
             // 
             // dgvEmployees
             // 
@@ -153,6 +156,7 @@
             dgvEmployees.RowHeadersWidth = 62;
             dgvEmployees.Size = new Size(724, 259);
             dgvEmployees.TabIndex = 12;
+            dgvEmployees.CellClick += dgvEmployees_CellClick;
             // 
             // Form1
             // 

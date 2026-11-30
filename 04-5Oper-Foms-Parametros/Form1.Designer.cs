@@ -151,7 +151,7 @@
             // lstResultados
             // 
             lstResultados.FormattingEnabled = true;
-            lstResultados.Location = new Point(12, 274);
+            lstResultados.Location = new Point(12, 273);
             lstResultados.Name = "lstResultados";
             lstResultados.Size = new Size(828, 379);
             lstResultados.TabIndex = 12;
