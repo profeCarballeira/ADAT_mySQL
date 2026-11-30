@@ -17,4 +17,9 @@
 1. Creo el método insert en el controlador pasándole un Employee
 1. En la vista asigno el botón insertar al manejador que lo invoca
 1. Lo mismo con modificar en el controlador y la vista
-1. 
+1. Pequeños retoques diseño: 
+    * textbox de id enable false
+    * dgv: anchor top left right, autosizecolumnsmode = fill, multiselect = false
+    * podríamos retocar el evento "selectionchange"
+    * Resaltar la tupla completa (selectionmode->Fullrowselect)al seleccionar hacer click en el dgv
+    * Queda por corregir error al hacer click en una celda y desplazar a otra tupla sin soltar ratón??
