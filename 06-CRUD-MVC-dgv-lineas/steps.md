@@ -1,0 +1,10 @@
+﻿# CRUD MVC en DataGridView con Edit y Delete en linea
+1. Crear las carpetas (modelo-vista-controlador). Puedo copiar y pegar del proyecto anterior
+1. Me quedo con el código fuente de "Controllers" y "Models" (cambiando los Workspaces)
+1. Insertar la librería (NuGET) MySql al proyecto
+1. Crear un formulario en la carpeta Views (FormEmployees) y hacer su namespace _xxxxx.Views
+1. Enlazar el comienzo del programa a este formulario
+1. Añadimos un dgv y un Botón "Añadir" al FormEmployees
+1. Añadimos en ese Form los using de Model y Controller y creamos un objeto controlador
+1. Crearmos un método ConfigurarGrid() para formatear el DataGridView
+1. Lanzar el ConfigurarGrid en el evento de Cargar "Load" el formulario
