@@ -13,4 +13,5 @@
 1. Crear Formulario Edición/Alta Empleado (FormEditEmployee)
 	* 3 label 2 textbox 1 DateTimePicker (format: Short) 2 botones
 1. Unir el botón Añadir del formulario principal con FormEditEmployee
-1.  
+	* Acordarse de hacer un using del Model para acceder al FromEditEmplooyee
+1. 
