@@ -4,8 +4,13 @@
 1. Insertar la librería (NuGET) MySql al proyecto
 1. Crear un formulario en la carpeta Views (FormEmployees) y hacer su namespace _xxxxx.Views
 1. Enlazar el comienzo del programa a este formulario
+1. Borrar Form1 (ya no lo uso)
 1. Añadimos un dgv y un Botón "Añadir" al FormEmployees
 1. Añadimos en ese Form los using de Model y Controller y creamos un objeto controlador
 1. Crearmos un método ConfigurarGrid() para formatear el DataGridView
 1. Lanzar el ConfigurarGrid en el evento de Cargar "Load" el formulario
 1. Crear un método CargarDatos y lanzarlo también desde el "Load"
+1. Crear Formulario Edición/Alta Empleado (FormEditEmployee)
+	* 3 label 2 textbox 1 DateTimePicker (format: Short) 2 botones
+1. Unir el botón Añadir del formulario principal con FormEditEmployee
+1.  

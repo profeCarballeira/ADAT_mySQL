@@ -36,15 +36,15 @@
             // dgvEmployees
             // 
             dgvEmployees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvEmployees.Location = new Point(62, 39);
+            dgvEmployees.Location = new Point(12, 23);
             dgvEmployees.Name = "dgvEmployees";
             dgvEmployees.RowHeadersWidth = 62;
-            dgvEmployees.Size = new Size(726, 225);
+            dgvEmployees.Size = new Size(776, 241);
             dgvEmployees.TabIndex = 0;
             // 
             // btnAdd
             // 
-            btnAdd.Location = new Point(397, 343);
+            btnAdd.Location = new Point(196, 303);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(112, 34);
             btnAdd.TabIndex = 1;

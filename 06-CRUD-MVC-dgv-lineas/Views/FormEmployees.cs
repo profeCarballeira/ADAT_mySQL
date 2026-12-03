@@ -1,5 +1,6 @@
 ﻿using _06_CRUD_MVC_dgv_lineas.Controllers;
 using _06_CRUD_MVC_dgv_lineas.Models;
+using _06_CRUD_MVC_dgv_lineas.Views;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -76,7 +77,12 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-
+            using (var frm = new FormEditEmployee()) {
+                if (frm.ShowDialog() == DialogResult.OK) {
+                    empCtl.Insertar(frm.empResult);
+                    CargarDatos();
+                }
+            }
         }
 
         private void FormEmployees_Load(object sender, EventArgs e)
