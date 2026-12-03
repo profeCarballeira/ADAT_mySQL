@@ -69,6 +69,11 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
 
         }
 
+        private void CargarDatos() {
+            dgvEmployees.DataSource = null;
+            dgvEmployees.DataSource = empCtl.GetAll();
+        }
+
         private void btnAdd_Click(object sender, EventArgs e)
         {
 
@@ -77,6 +82,7 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
         private void FormEmployees_Load(object sender, EventArgs e)
         {
             ConfigurarGrid();
+            CargarDatos();
         }
     }
 }

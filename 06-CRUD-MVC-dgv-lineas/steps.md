@@ -8,3 +8,4 @@
 1. Añadimos en ese Form los using de Model y Controller y creamos un objeto controlador
 1. Crearmos un método ConfigurarGrid() para formatear el DataGridView
 1. Lanzar el ConfigurarGrid en el evento de Cargar "Load" el formulario
+1. Crear un método CargarDatos y lanzarlo también desde el "Load"
