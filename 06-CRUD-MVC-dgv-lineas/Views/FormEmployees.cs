@@ -1,4 +1,5 @@
 ﻿using _06_CRUD_MVC_dgv_lineas.Controllers;
+using _06_CRUD_MVC_dgv_lineas.Resources;
 using _06_CRUD_MVC_dgv_lineas.Models;
 using _06_CRUD_MVC_dgv_lineas.Views;
 using System;
@@ -31,7 +32,7 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
             var colEdit = new DataGridViewImageColumn();
             colEdit.Name = "btnModify";
             colEdit.HeaderText = "Modificar";
-            //colEdit.Image = Resources.edit24;
+            colEdit.Image = Resource1.edit24;
             colEdit.Width = 50;
             dgvEmployees.Columns.Add(colEdit);
 
@@ -39,7 +40,7 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
             var colDelete = new DataGridViewImageColumn();
             colDelete.Name = "btnDelete";
             colDelete.HeaderText = "Borrar";
-            //colDelete.Image = Resources.delete24;
+            colDelete.Image = Resource1.delete24;
             colDelete.Width = 50;
             dgvEmployees.Columns.Add(colDelete);
 

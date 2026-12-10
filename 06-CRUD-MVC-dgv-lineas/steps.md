@@ -14,4 +14,13 @@
 	* 3 label 2 textbox 1 DateTimePicker (format: Short) 2 botones
 1. Unir el botón Añadir del formulario principal con FormEditEmployee
 	* Acordarse de hacer un using del Model para acceder al FromEditEmplooyee
-1. 
+1. Crar una carpeta Resources
+	* Meter los dos iconos: delete24.png y edit24.png
+	* Crear un nuevo elemento Recursos (Resources1.cs) en la misma carpeta
+		* Cambiar el namespaces _06_CRUD.....Resources
+	* Crear dos elementos tipo imagen en el diseñador
+	* Añadir "Resources" al namespace del fichero Resoources.Designer.cs
+	* Crear un recurso de tipo "Image" con nombre delete24 y asociarlo a su fichero .png
+	* Lo mismo con edit24....
+	* Descomentar la parte correspondiente en el datagridview en ConfigurarGrid()
+	* Acordarse de hacer el using de este Resources.
