@@ -24,3 +24,7 @@
 	* Lo mismo con edit24....
 	* Descomentar la parte correspondiente en el datagridview en ConfigurarGrid()
 	* Acordarse de hacer el using de este Resources.
+1. Crear un método en el controlador para obtener los datos de un empleado (GetById)
+1. Programar el evento click del dataGridView
+1. Controlar cuando se hace click en la columna de edición e invocar al formulario, pasándole los datos
+1. Hacer lo mismo con el borrado

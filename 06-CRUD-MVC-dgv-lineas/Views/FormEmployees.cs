@@ -71,15 +71,18 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
 
         }
 
-        private void CargarDatos() {
+        private void CargarDatos()
+        {
             dgvEmployees.DataSource = null;
             dgvEmployees.DataSource = empCtl.GetAll();
         }
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            using (var frm = new FormEditEmployee()) {
-                if (frm.ShowDialog() == DialogResult.OK) {
+            using (var frm = new FormEditEmployee())
+            {
+                if (frm.ShowDialog() == DialogResult.OK)
+                {
                     empCtl.Insertar(frm.empResult);
                     CargarDatos();
                 }
@@ -90,6 +93,39 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
         {
             ConfigurarGrid();
             CargarDatos();
+        }
+
+        private void dgvEmployees_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0 || e.ColumnIndex <1)
+                return;
+            var fila = dgvEmployees.Rows[e.RowIndex];
+            int id = Convert.ToInt32(fila.Cells["EmployeeID"].Value);
+
+            //Borrar
+            if (dgvEmployees.Columns[e.ColumnIndex].Name == "btnDelete") {
+                if (MessageBox.Show("¿Desear borrar este empleado?", "Confirmar",
+                    MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes) {
+                    empCtl.Delete(id);
+                    CargarDatos();
+                }
+                return;
+            }
+
+            //Editar
+            if (dgvEmployees.Columns[e.ColumnIndex].Name == "btnModify"){
+                var emp = empCtl.GetById(id);
+                if (emp == null) return;
+                using (var frm = new FormEditEmployee(emp))
+                {
+                    if (frm.ShowDialog() == DialogResult.OK)
+                    {
+                        empCtl.Update(frm.empResult);
+                        CargarDatos();
+                    }
+                }
+                return;
+            }
         }
     }
 }

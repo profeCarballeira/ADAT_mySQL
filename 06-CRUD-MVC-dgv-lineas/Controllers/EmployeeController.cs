@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.Eventing.Reader;
 using System.Text;
 using _06_CRUD_MVC_dgv_lineas.Models;
 using MySql.Data.MySqlClient;
@@ -32,6 +33,33 @@ namespace _06_CRUD_MVC_dgv_lineas.Controllers
             return empleados;
         }
 
+        public Employee GetById(int id) {
+            using (MySqlConnection conn = new MySqlConnection(cadConexion))
+            {
+                conn.Open();
+                string sql = "SELECT EmployeeID, FirstName, LastName, BirthDate FROM employees WHERE EmployeeID = @id";
+
+                using (var cmd = new MySqlCommand(sql, conn)) {
+                    cmd.Parameters.AddWithValue("@id", id);
+
+                    using (var dr = cmd.ExecuteReader()) {
+                        if (dr.Read())
+                        {
+                            return new Employee
+                            {
+                                EmployeeID = Convert.ToInt32(dr["EmployeeID"]),
+                                FirstName = dr["FirstName"].ToString(),
+                                LastName = dr["LastName"].ToString(),
+                                BirthDate = Convert.ToDateTime(dr["BirthDate"])
+                            };
+                        }
+                        else return (null);
+                    }                    
+                }
+            }
+        
+        
+        }
         public bool Delete(int id) {
             using (MySqlConnection conn = new MySqlConnection(cadConexion)) { 
                 conn.Open ();

@@ -41,6 +41,7 @@
             dgvEmployees.RowHeadersWidth = 62;
             dgvEmployees.Size = new Size(776, 241);
             dgvEmployees.TabIndex = 0;
+            dgvEmployees.CellClick += dgvEmployees_CellClick;
             // 
             // btnAdd
             // 
