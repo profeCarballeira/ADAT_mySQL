@@ -35,12 +35,19 @@
             // 
             // dgvEmployees
             // 
-            dgvEmployees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvEmployees.Location = new Point(12, 23);
+            dgvEmployees.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            dgvEmployees.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvEmployees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize; dgvEmployees.Location = new Point(12, 23);
             dgvEmployees.Name = "dgvEmployees";
             dgvEmployees.RowHeadersWidth = 62;
             dgvEmployees.Size = new Size(776, 241);
             dgvEmployees.TabIndex = 0;
+            dgvEmployees.AllowUserToAddRows = false;
+            dgvEmployees.AllowUserToDeleteRows = false;
+            dgvEmployees.MultiSelect = false;
+            dgvEmployees.ReadOnly = true;
+            dgvEmployees.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            dgvEmployees.RowHeadersVisible = false;
             dgvEmployees.CellClick += dgvEmployees_CellClick;
             // 
             // btnAdd

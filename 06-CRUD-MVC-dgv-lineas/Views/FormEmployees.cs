@@ -97,7 +97,7 @@ namespace _06_CRUD_MVC_dgv_lineas.Views
 
         private void dgvEmployees_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex < 0 || e.ColumnIndex <1)
+            if (e.RowIndex < 0 )
                 return;
             var fila = dgvEmployees.Rows[e.RowIndex];
             int id = Convert.ToInt32(fila.Cells["EmployeeID"].Value);

@@ -28,3 +28,4 @@
 1. Programar el evento click del dataGridView
 1. Controlar cuando se hace click en la columna de edición e invocar al formulario, pasándole los datos
 1. Hacer lo mismo con el borrado
+1. En el commit "diseño" añadidas algunas propiedades del dataGridView
